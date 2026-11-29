@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RasaChat Lite — Chatbot Sederhana PHP &amp; SQL</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Sidebar Manajemen Intent -->
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-header">
+        <div class="brand">
+          <div class="brand-badge" aria-hidden="true">R</div>
+          <div>
+            <h1>RasaChat Lite</h1>
+            <p class="subtitle">NLU Sederhana · PHP &amp; SQL</p>
+          </div>
+        </div>
+        <span class="db-pill" id="dbBadge" title="Driver database aktif">Memuat...</span>
+      </div>
+
+      <section class="panel-card">
+        <h2>Latih Intent Baru</h2>
+        <form id="intentForm" class="intent-form">
+          <label>
+            Nama Intent
+            <input type="text" id="intentName" placeholder="contoh: jadwal_kuliah" required>
+          </label>
+          <label>
+            Pola Kata Kunci (pisahkan dengan <code>|</code>)
+            <input type="text" id="intentPatterns" placeholder="jadwal|jam kuliah|kelas kapan" required>
+          </label>
+          <label>
+            Respons Bot
+            <textarea id="intentResponse" rows="2" placeholder="Jadwal kuliah IPPL hari Senin pukul 08.00." required></textarea>
+          </label>
+          <label>
+            Quick Replies (opsional, pisahkan <code>|</code>)
+            <input type="text" id="intentQuickReplies" placeholder="Bantuan|Terima kasih">
+          </label>
+          <button type="submit" class="btn-primary">Simpan Intent</button>
+          <p class="form-feedback" id="intentFeedback" aria-live="polite"></p>
+        </form>
+      </section>
+
+      <section class="panel-card intent-list-card">
+        <div class="panel-row">
+          <h2>Daftar Intent (<span id="intentCount">0</span>)</h2>
+          <button type="button" id="refreshIntentsBtn" class="btn-ghost" title="Muat ulang daftar intent">Muat ulang</button>
+        </div>
+        <ul class="intent-list" id="intentList"></ul>
+      </section>
+    </aside>
+
+    <!-- Area Percakapan Utama -->
+    <main class="chat-main">
+      <header class="chat-header">
+        <div class="chat-header-left">
+          <button type="button" id="toggleSidebarBtn" class="btn-icon mobile-only" aria-label="Buka panel intent">☰</button>
+          <div>
+            <h2>Asisten Virtual</h2>
+            <p class="status-text"><span class="status-dot"></span> Siap menjawab berdasarkan intent SQL</p>
+          </div>
+        </div>
+        <button type="button" id="resetChatBtn" class="btn-danger-outline">Reset Chat</button>
+      </header>
+
+      <section class="chat-messages" id="chatMessages" aria-live="polite"></section>
+
+      <div class="quick-replies-bar" id="quickRepliesBar"></div>
+
+      <form class="chat-input-bar" id="chatForm">
+        <input
+          type="text"
+          id="messageInput"
+          placeholder="Ketik pesan... (misal: halo, apa itu ippl?, jam berapa sekarang)"
+          autocomplete="off"
+          required
+        >
+        <button type="submit" id="sendBtn" class="btn-primary">Kirim</button>
+      </form>
+    </main>
+  </div>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
