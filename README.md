@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # RasaChat Lite — Chatbot Sederhana (HTML, CSS, JS, PHP, SQL)
 
 Aplikasi chatbot sederhana yang terinspirasi dari konsep **intent**, **pattern matching**, **confidence score**, dan **quick replies** pada Rasa, dibuat menggunakan HTML, CSS, JavaScript, PHP, dan SQL.
@@ -32,3 +33,14 @@ D:\xampp\php\php.exe -n -d extension_dir=D:\xampp\php\ext -d extension=pdo_mysql
 ```
 
 Lalu buka `http://localhost:8000` di browser.
+=======
+# Tubes IPPL Kelompok 2
+
+Jundi Amru Abbas Difaullah (103112400143)
+
+Devi Yuliana (103112400151)
+
+Zalfa Athallah Pasha H (103112400196)
+
+Fandika Primadani (103112400231)
+>>>>>>> origin/main
