@@ -1,0 +1,63 @@
+================================================================================
+ RUANG RASA - PANDUAN CEPAT TESTING DI LAPTOP 
+================================================================================
+
+Aplikasi "Ruang Rasa" ini sudah dilengkapi FITUR AUTO-INSTALL DATABASE OTOMATIS!
+
+--------------------------------------------------------------------------------
+1. SYARAT SEBELUM TESTING
+--------------------------------------------------------------------------------
+- Komputer / Laptop sudah terpasang XAMPP.
+- Browser (Google Chrome, Microsoft Edge, Mozilla Firefox, dll).
+
+--------------------------------------------------------------------------------
+2. CARA MENJALANKAN
+--------------------------------------------------------------------------------
+LANGKAH 1: Salin Folder Proyek
+- Copy / Ekstrak seluruh folder "ruang_rasa" ke direktori htdocs XAMPP:
+  Lokasi: C:\xampp\htdocs\ruang_rasa
+
+  (Pastikan file seperti index.php, admin.php, api.php, config.php langsung ada 
+   di dalam C:\xampp\htdocs\ruang_rasa\)
+
+LANGKAH 2: Nyalakan XAMPP
+- Buka aplikasi "XAMPP Control Panel".
+- Klik tombol [Start] pada APACHE.
+- Klik tombol [Start] pada MYSQL.
+
+LANGKAH 3: Buka Aplikasi di Browser!
+- Buka browser dan buka:
+  http://localhost/ruang_rasa/
+ 
+--------------------------------------------------------------------------------
+3. LINK AKSES APLIKASI
+--------------------------------------------------------------------------------
+A. APLIKASI PELANGGAN:
+   http://localhost/ruang_rasa/
+
+B. PORTAL KASIR & ADMIN BACK-OFFICE:
+   http://localhost/ruang_rasa/admin.php
+
+C. AKSES DARI HP (SATU WI-FI / HOTSPOT):
+   1. Hubungkan HP ke Wi-Fi / Hotspot yang sama dengan laptop.
+   2. Di laptop: buka Command Prompt (cmd), ketik: ipconfig
+   3. Cari "IPv4 Address", Contohnya: 192.168.1.15
+   4. Buka browser HP dan ketik:
+      http://192.168.1.15/ruang_rasa/
+
+--------------------------------------------------------------------------------
+4. Akun Demo Untuk Admin&Kasir
+--------------------------------------------------------------------------------
+Kasir:
+- Username: kasir01 | Password: Jundi01 (Kasir 1)
+- Username: kasir02 | Password: Devi02  (Kasir 2)
+- Username: kasir03 | Password: Fandika03 (Kasir 3)
+- username: kasir04 | Password: Zalfa04 (Kasir 4)
+
+Admin:
+- Username: admin01 | Password: Jundi01
+- Username: admin02 | Password: Devi02
+- Username: admin03 | Password: Fandika03
+- Username: admin04 | Password: Zalfa04
+================================================================================
+
